@@ -44,7 +44,7 @@ cp -r PATH-TO-CLONE/agda-stdlib-pages/pages .
 ```
 
 > [!TIP]
-> Run `sh pages/REF-pages.sh` to execute the remaining steps automatically!
+> Run `sh pages/ref-pages.sh` to execute the remaining steps automatically!
 
 ### Add the [agda-pages repository] as a submodule
 
