@@ -27,11 +27,20 @@ The installation commands are to be run from the **project root** directory.
 
 ### Create a branch for version `REF`
 
-The webpages for each version `REF` of the website are to be generated separately,
+The webpages for each release version `REF` of the website are to be generated separately,
 using a fresh branch **`REF-pages`** corresponding to the `REF` version of the library.
 
 ```sh
 git checkout -b REF-pages REF --recurse-submodules
+git push -u origin REF-pages
+```
+
+For the development branches `master` and `experimental`, create the new branch
+by:
+
+```sh
+git checkout upstream/REF --recurse-submodules
+git checkout -b REF-pages --recurse-submodules
 git push -u origin REF-pages
 ```
 
