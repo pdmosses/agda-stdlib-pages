@@ -39,7 +39,7 @@ For the development branches `master` and `experimental`, create the new branch
 by:
 
 ```sh
-git checkout upstream/REF --recurse-submodules
+git checkout REF
 git checkout -b REF-pages --recurse-submodules
 git push -u origin REF-pages
 ```
@@ -79,7 +79,8 @@ The root directory of the `REF-pages` branch should now include:
     ├─  docs/
     │   ├─ .nav.yml
     │   └─ About.md
-    └─  Makefile
+    ├─  Makefile
+    └─  ref-pages.sh
 ```
 
 Website generation and deployment add further files to the [pages] directory,
@@ -125,7 +126,8 @@ make serve
     as set in the `Makefile` (default: `8000`).
     
 The preview does *not* include previously deployed versions of the website,
-nor do the pages display a version selector.
+nor do the pages display a version selector. Ignore any warnings about
+`"GET /versions.json HTTP/1.1" code 404`.
 
 ## Website deployment to GitHub Pages
 
