@@ -81,7 +81,7 @@ endef
 
 .PHONY: copy-html
 copy-html: clean
-	@git clone --depth 1 --single-branch --branch gh-pages https://github.com/agda/agda-stdlib temp
+	@git clone --depth 1 --single-branch --branch gh-pages https://github.com/pdmosses/agda-stdlib temp
 	@if [ -d "temp/$(REF)" ]; then \
 	    mkdir -p html && cp temp/$(REF)/*.html html; \
 	else \
