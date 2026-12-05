@@ -131,8 +131,8 @@ nor do the pages display a version selector. Ignore any warnings about
 
 ## Website deployment to GitHub Pages
 
-The generated website for each version of the library is deployed to the
-`pages` directory using the `gh-pages` branch.
+The generated website for each version of the library is deployed to a separate
+directory using the `gh-pages` branch.
 
 > [!WARNING]
 > If you push to the `master`, `experimental`, or any `v*-release` branch
@@ -162,7 +162,7 @@ make deploy VERSION=REF
 ```
 
 The URL of the index page of the deployed version `REF` is
-`https://OWNER.github.io/agda-stdlib/pages/REF/`.
+`https://OWNER.github.io/agda-stdlib/REF/`.
 
 > [!TIP]
 > If the value of `VERSION` is set to `REF` in the [Makefile], the `VERSION=REF`
@@ -180,9 +180,9 @@ make default VERSION=REF
 
 This deploys `default` as an alias for version `REF`. It may take several minutes.
 
-It also redirects the URL `https://OWNER.github.io/agda-stdlib/pages/` of the
+It also redirects the URL `https://OWNER.github.io/agda-stdlib/` of the
 website home page to the index page of the `default` version
-`https://OWNER.github.io/agda-stdlib/pages/default/`.
+`https://OWNER.github.io/agda-stdlib/default/`.
 
 ### Website version updates
 

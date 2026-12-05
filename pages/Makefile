@@ -69,10 +69,6 @@ repo_url:  https://github.com/$(OWNER)/agda-stdlib/tree/$(BRANCH)
 extra:
   version:
     provider: mike
-
-plugins:
-  mike:
-    deploy_prefix: 'pages'
 endef
 
 # `make copy-html` copies HTML files for version REF from the gh-pages branch
@@ -81,7 +77,7 @@ endef
 
 .PHONY: copy-html
 copy-html: clean
-	@git clone --depth 1 --single-branch --branch gh-pages https://github.com/pdmosses/agda-stdlib temp
+	@git clone --depth 1 --single-branch --branch gh-pages https://github.com/agda/agda-stdlib temp
 	@if [ -d "temp/$(REF)" ]; then \
 	    mkdir -p html && cp temp/$(REF)/*.html html; \
 	else \
